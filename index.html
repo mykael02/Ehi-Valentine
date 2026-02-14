@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="header">
+            <div class="heart-icon">💝</div>
+            <h1 class="title">Happy Valentine's Day!</h1>
+            <p class="subtitle">To My Wonderful Sister</p>
+        </header>
+
+        <!-- Valentine Cards Section -->
+        <section class="cards-section">
+            <!-- Card for Sister -->
+            <div class="valentine-card" data-person="sister">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="Ehi.jpg" alt="Sister" class="card-front-image clickable-image">
+                        <div class="card-decoration">
+                            <span class="heart">💗</span>
+                            <span class="heart">💝</span>
+                            <span class="heart">💗</span>
+                        </div>
+                        <h2>For My Wonderful Sister</h2>
+                        <p class="click-hint">Click to open 💌</p>
+                    </div>
+                    <div class="card-back">
+                        <div class="card-images">
+                            <img src="Ehi2.jpg" alt="Sister" class="card-image clickable-image">
+                        </div>
+                        <div class="message">
+                            <h3>Dear Ehi,</h3>
+                            <p>
+                                To my vertically challenged sister.
+                            </p>
+                            <p>
+                                Happy Valentines Day! You are stuck with me for life, so honestly, you are the real winner here 😌💘
+                            </p>
+                            <p class="signature">Love you always 💕</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Message Section -->
+        <section class="special-section">
+            <div class="special-message">
+                <div class="sparkle">✨</div>
+                <h2>You Mean The World To Me!</h2>
+                <p>Happy Valentines Day to the person who steals my clothes and spends all my money.
+                   Who needs a Valentine when you have an amazing sibling like me? You are welcome 😌💖
+                   Love you.</p>
+                <div class="love-meter">
+                    <span class="love-label">Love Level:</span>
+                    <div class="meter-bar">
+                        <div class="meter-fill"></div>
+                    </div>
+                    <span class="love-percent">∞%</span>
+                </div>
+                <div class="sparkle">✨</div>
+            </div>
+        </section>
+
+        <!-- Interactive Section -->
+        <section class="interactive-section">
+            <button class="surprise-btn" id="surpriseBtn">
+                <span class="btn-text">Click for a Surprise!</span>
+                <span class="btn-hearts">💝💖💕</span>
+            </button>
+        </section>
+
+        <footer class="footer">
+            <p>Made with 💖 for my wonderful sister</p>
+            <p class="year">Valentine's Day 2026</p>
+        </footer>
+    </main>
+
+    <!-- Surprise Modal -->
+    <div class="modal" id="surpriseModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="modal-hearts">💕💖💕</div>
+            <h2>You Are Loved!</h2>
+            <p>No matter the distance or time, you'll always have a special place in my heart.</p>
+            <div class="modal-animation">
+                <span>🌹</span>
+                <span>💝</span>
+                <span>🌹</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div class="lightbox" id="imageLightbox">
+        <span class="lightbox-close" id="closeLightbox">&times;</span>
+        <img class="lightbox-image" id="lightboxImage" src="" alt="Enlarged image">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
